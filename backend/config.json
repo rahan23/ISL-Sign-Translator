@@ -1,0 +1,35 @@
+{
+  "app_name": "Sign Translator",
+  "api_prefix": "/api",
+  "frontend_dir": "frontend/src",
+  "database_path": "backend/sign_language.db",
+  "log_dir": "backend/logs",
+  "model_path": "models/isl_landmark_mlp.pt",
+  "architecture": "landmark_mlp",
+  "labels_path": "data/isl_labels.json",
+  "library_dataset_dir": "data/kaggle/isl-data/isl_dataset",
+  "default_language": "en",
+  "frame_size": 160,
+  "smoothing_window": 6,
+  "commit_threshold": 3,
+  "stable_threshold": 0.5,
+  "prediction_min_confidence": 0.45,
+  "max_phrase_length": 120,
+  "gesture_gap_ms": 700,
+  "hand_detection": {
+    "enabled": true,
+    "max_num_hands": 1,
+    "min_detection_confidence": 0.55,
+    "min_tracking_confidence": 0.55
+  },
+  "tts": {
+    "enabled": true,
+    "rate": 165,
+    "volume": 0.95
+  },
+  "languages": {
+    "en": "English",
+    "hi": "Hindi",
+    "bn": "Bengali"
+  }
+}

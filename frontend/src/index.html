@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Translator</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>Real-Time Sign Language Translator</h1>
+    <p>Live recognition with MediaPipe hand detection, text-to-sign playback, and a learning library.</p>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Live Recognition</h2>
+      <video id="video" autoplay muted playsinline></video>
+      <div class="stats">
+        <div><span>Prediction</span><b id="prediction">Waiting</b></div>
+        <div><span>Smoothed</span><b id="smoothed">-</b></div>
+        <div><span>Confidence</span><b id="confidence">-</b></div>
+      </div>
+      <div class="phrase">
+        <span>Recognized Phrase</span>
+        <p id="phrase">No characters yet</p>
+      </div>
+      <div id="topPredictions" class="chips"></div>
+      <button id="startCamera">Start Camera</button>
+      <button id="speakBtn">Speak Phrase</button>
+    </section>
+
+    <section class="card">
+      <h2>Text to Sign</h2>
+      <textarea id="textInput" placeholder="Type a character or a word"></textarea>
+      <button id="convertBtn">Convert</button>
+      <div class="sign-box">
+        <img id="signImage" alt="Sign preview" />
+        <p id="signLabel">-</p>
+      </div>
+      <div id="sequence" class="chips"></div>
+    </section>
+
+    <section class="card full">
+      <div class="library-header">
+        <h2>Sign Library</h2>
+        <input id="librarySearch" type="text" placeholder="Search digit or character" />
+      </div>
+      <div id="library" class="grid-lib"></div>
+    </section>
+  </div>
+</div>
+<script src="/assets/app.js"></script>
+</body>
+</html>
